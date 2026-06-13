@@ -1,0 +1,4 @@
+# NayePankh Foundation - Python Dependencies
+# All core libraries used (tkinter & sqlite3) are part of Python's standard library.
+# No additional pip packages are required.
+# Python >= 3.8 recommended.
